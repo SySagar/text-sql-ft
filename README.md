@@ -6,6 +6,8 @@ A laptop-scale experiment that fine-tunes a small open-weights model with QLoRA 
 
 Base model: `Qwen/Qwen3.5-0.8B` · 1 epoch · seq len 512 · batch 1 × grad accum 8 · LR 2e-4 · 100 held-out rows.
 
+For complete picture - go through [runs](https://github.com/SySagar/text-sql-ft/tree/master/runs)
+
 | Metric | Baseline | Tuned (r=16) |
 | --- | ---: | ---: |
 | F1 | 0.5024 | **0.9006** |
