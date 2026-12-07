@@ -1,0 +1,9 @@
+{
+  "model": "Qwen/Qwen3.5-0.8B",
+  "adapter": null,
+  "split": "data/sql_test",
+  "n": 100,
+  "exact_match": 0.0,
+  "normalized_exact_match": 0.0,
+  "f1": 0.5024143974857873
+}
