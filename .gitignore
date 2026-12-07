@@ -25,7 +25,10 @@ unsloth_compiled_cache/
 
 # Local data / model caches
 .cache/
-data/cache/
+data/
 
 # Secrets
 .env
+
+# Local learning notes (not tracked)
+learning-notes.md
