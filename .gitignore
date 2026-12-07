@@ -1,0 +1,31 @@
+# Python bytecode / tooling caches
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Unsloth generated/compiled artifacts (auto-regenerated)
+unsloth_compiled_cache/
+
+# Training runs and outputs
+# runs/
+# outputs/
+# wandb/
+# *.gguf
+# *.log
+
+# Local data / model caches
+.cache/
+data/cache/
+
+# Secrets
+.env
