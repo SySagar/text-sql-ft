@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="720" height="400" fill="#ffffff"/>
+<text x="64" y="26" font-size="17" font-weight="600" fill="#24292f">Peak VRAM vs rank</text>
+<text x="64" y="44" font-size="12" fill="#57606a">nvidia-smi sampled every 2 s during training (RTX 3050 Laptop, 4096 MiB)</text>
+<line x1="64" y1="344.0" x2="696" y2="344.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="54" y="348.0" font-size="11" fill="#57606a" text-anchor="end">0</text>
+<line x1="64" y1="285.6" x2="696" y2="285.6" stroke="#d8dee4" stroke-width="1"/>
+<text x="54" y="289.6" font-size="11" fill="#57606a" text-anchor="end">500</text>
+<line x1="64" y1="227.2" x2="696" y2="227.2" stroke="#d8dee4" stroke-width="1"/>
+<text x="54" y="231.2" font-size="11" fill="#57606a" text-anchor="end">1000</text>
+<line x1="64" y1="168.8" x2="696" y2="168.8" stroke="#d8dee4" stroke-width="1"/>
+<text x="54" y="172.8" font-size="11" fill="#57606a" text-anchor="end">1500</text>
+<line x1="64" y1="110.4" x2="696" y2="110.4" stroke="#d8dee4" stroke-width="1"/>
+<text x="54" y="114.4" font-size="11" fill="#57606a" text-anchor="end">2000</text>
+<line x1="64" y1="52.0" x2="696" y2="52.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="54" y="56.0" font-size="11" fill="#57606a" text-anchor="end">2500</text>
+<line x1="64" y1="52" x2="64" y2="344" stroke="#57606a" stroke-width="1"/>
+<line x1="64" y1="344" x2="696" y2="344" stroke="#57606a" stroke-width="1"/>
+<text x="16" y="198.0" font-size="12" fill="#57606a" text-anchor="middle" transform="rotate(-90 16 198.0)">MiB</text>
+<rect x="126.0" y="107.2" width="32.0" height="236.8" rx="2" fill="#dd8452"><title>Peak VRAM (MiB): 2027</title></rect>
+<text x="142.0" y="102.2" font-size="10" fill="#24292f" text-anchor="middle">2027</text>
+<text x="143.0" y="364" font-size="12" fill="#24292f" text-anchor="middle">r=4</text>
+<rect x="284.0" y="100.8" width="32.0" height="243.2" rx="2" fill="#dd8452"><title>Peak VRAM (MiB): 2082</title></rect>
+<text x="300.0" y="95.8" font-size="10" fill="#24292f" text-anchor="middle">2082</text>
+<text x="301.0" y="364" font-size="12" fill="#24292f" text-anchor="middle">r=8</text>
+<rect x="442.0" y="95.6" width="32.0" height="248.4" rx="2" fill="#dd8452"><title>Peak VRAM (MiB): 2127</title></rect>
+<text x="458.0" y="90.6" font-size="10" fill="#24292f" text-anchor="middle">2127</text>
+<text x="459.0" y="364" font-size="12" fill="#24292f" text-anchor="middle">r=16</text>
+<rect x="600.0" y="94.2" width="32.0" height="249.8" rx="2" fill="#dd8452"><title>Peak VRAM (MiB): 2139</title></rect>
+<text x="616.0" y="89.2" font-size="10" fill="#24292f" text-anchor="middle">2139</text>
+<text x="617.0" y="364" font-size="12" fill="#24292f" text-anchor="middle">r=32</text>
+</svg>

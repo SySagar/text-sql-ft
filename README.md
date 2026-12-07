@@ -40,6 +40,19 @@ Baseline failure modes on all 100 test rows: 47 used `SELECT *`, 81 used single 
 
 Requires Python, a CUDA GPU (~4 GB VRAM is enough), and `nvidia-smi`.
 
+### Tested on
+
+| Component | Spec |
+| --- | --- |
+| Machine | Laptop(Windows), WSL2 Ubuntu (project on the Linux filesystem, not `/mnt/c`) |
+| RAM | 16 GB |
+| GPU | NVIDIA RTX 3050 , 4 GB VRAM (4.29 GB reported), compute capability 8.6 |
+| Driver stack | CUDA 13.0 (`torch 2.14.1+cu130`) |
+| Python | 3.14.4 |
+| Key packages | unsloth 2026.12.3 · transformers 5.17.0 · trl 1.15.0 · peft 0.22.0 · bitsandbytes 0.50.2 · datasets 4.8.5 |
+
+The 4 GB card is enough because training uses 4-bit QLoRA, batch size 1, and 512-token sequences. Peak VRAM across the rank sweep was ~2.0–2.1 GiB. On Windows, use WSL2 — `bitsandbytes` is much easier there; a free Colab T4 (16 GB) is the fallback for larger models.
+
 ```bash
 python3 -m venv .venv && source .venv/bin/activate
 pip install unsloth datasets

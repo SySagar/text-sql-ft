@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" font-family="-apple-system,Segoe UI,Helvetica,Arial,sans-serif">
+<rect width="720" height="400" fill="#ffffff"/>
+<text x="64" y="26" font-size="17" font-weight="600" fill="#24292f">F1 distribution across test rows</text>
+<text x="64" y="44" font-size="12" fill="#57606a">Buckets of token-level F1; higher is better. Bars are counts out of 100.</text>
+<line x1="64" y1="344.0" x2="696" y2="344.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="54" y="348.0" font-size="11" fill="#57606a" text-anchor="end">0.0</text>
+<line x1="64" y1="285.6" x2="696" y2="285.6" stroke="#d8dee4" stroke-width="1"/>
+<text x="54" y="289.6" font-size="11" fill="#57606a" text-anchor="end">20.0</text>
+<line x1="64" y1="227.2" x2="696" y2="227.2" stroke="#d8dee4" stroke-width="1"/>
+<text x="54" y="231.2" font-size="11" fill="#57606a" text-anchor="end">40.0</text>
+<line x1="64" y1="168.8" x2="696" y2="168.8" stroke="#d8dee4" stroke-width="1"/>
+<text x="54" y="172.8" font-size="11" fill="#57606a" text-anchor="end">60.0</text>
+<line x1="64" y1="110.4" x2="696" y2="110.4" stroke="#d8dee4" stroke-width="1"/>
+<text x="54" y="114.4" font-size="11" fill="#57606a" text-anchor="end">80.0</text>
+<line x1="64" y1="52.0" x2="696" y2="52.0" stroke="#d8dee4" stroke-width="1"/>
+<text x="54" y="56.0" font-size="11" fill="#57606a" text-anchor="end">100.0</text>
+<line x1="64" y1="52" x2="64" y2="344" stroke="#57606a" stroke-width="1"/>
+<line x1="64" y1="344" x2="696" y2="344" stroke="#57606a" stroke-width="1"/>
+<text x="16" y="198.0" font-size="12" fill="#57606a" text-anchor="middle" transform="rotate(-90 16 198.0)">Rows</text>
+<rect x="82.2" y="341.1" width="16.5" height="2.9" rx="1.5" fill="#8b93a1"><title>baseline: 1 rows</title></rect>
+<rect x="100.2" y="341.1" width="16.5" height="2.9" rx="1.5" fill="#4c72b0"><title>r4: 1 rows</title></rect>
+<rect x="118.2" y="341.1" width="16.5" height="2.9" rx="1.5" fill="#55a868"><title>r8: 1 rows</title></rect>
+<rect x="136.2" y="344.0" width="16.5" height="0.0" rx="1.5" fill="#dd8452"><title>r16: 0 rows</title></rect>
+<rect x="154.2" y="341.1" width="16.5" height="2.9" rx="1.5" fill="#c44e52"><title>r32: 1 rows</title></rect>
+<text x="127.2" y="364" font-size="11" fill="#24292f" text-anchor="middle">0.0–0.2</text>
+<rect x="208.6" y="273.9" width="16.5" height="70.1" rx="1.5" fill="#8b93a1"><title>baseline: 24 rows</title></rect>
+<rect x="226.6" y="335.2" width="16.5" height="8.8" rx="1.5" fill="#4c72b0"><title>r4: 3 rows</title></rect>
+<rect x="244.6" y="341.1" width="16.5" height="2.9" rx="1.5" fill="#55a868"><title>r8: 1 rows</title></rect>
+<rect x="262.6" y="338.2" width="16.5" height="5.8" rx="1.5" fill="#dd8452"><title>r16: 2 rows</title></rect>
+<rect x="280.6" y="341.1" width="16.5" height="2.9" rx="1.5" fill="#c44e52"><title>r32: 1 rows</title></rect>
+<text x="253.6" y="364" font-size="11" fill="#24292f" text-anchor="middle">0.2–0.4</text>
+<rect x="335.0" y="215.5" width="16.5" height="128.5" rx="1.5" fill="#8b93a1"><title>baseline: 44 rows</title></rect>
+<rect x="353.0" y="335.2" width="16.5" height="8.8" rx="1.5" fill="#4c72b0"><title>r4: 3 rows</title></rect>
+<rect x="371.0" y="329.4" width="16.5" height="14.6" rx="1.5" fill="#55a868"><title>r8: 5 rows</title></rect>
+<rect x="389.0" y="332.3" width="16.5" height="11.7" rx="1.5" fill="#dd8452"><title>r16: 4 rows</title></rect>
+<rect x="407.0" y="329.4" width="16.5" height="14.6" rx="1.5" fill="#c44e52"><title>r32: 5 rows</title></rect>
+<text x="380.0" y="364" font-size="11" fill="#24292f" text-anchor="middle">0.4–0.6</text>
+<rect x="461.4" y="259.3" width="16.5" height="84.7" rx="1.5" fill="#8b93a1"><title>baseline: 29 rows</title></rect>
+<rect x="479.4" y="297.3" width="16.5" height="46.7" rx="1.5" fill="#4c72b0"><title>r4: 16 rows</title></rect>
+<rect x="497.4" y="297.3" width="16.5" height="46.7" rx="1.5" fill="#55a868"><title>r8: 16 rows</title></rect>
+<rect x="515.4" y="297.3" width="16.5" height="46.7" rx="1.5" fill="#dd8452"><title>r16: 16 rows</title></rect>
+<rect x="533.4" y="309.0" width="16.5" height="35.0" rx="1.5" fill="#c44e52"><title>r32: 12 rows</title></rect>
+<text x="506.4" y="364" font-size="11" fill="#24292f" text-anchor="middle">0.6–0.8</text>
+<rect x="587.8" y="338.2" width="16.5" height="5.8" rx="1.5" fill="#8b93a1"><title>baseline: 2 rows</title></rect>
+<rect x="605.8" y="119.2" width="16.5" height="224.8" rx="1.5" fill="#4c72b0"><title>r4: 77 rows</title></rect>
+<rect x="623.8" y="119.2" width="16.5" height="224.8" rx="1.5" fill="#55a868"><title>r8: 77 rows</title></rect>
+<rect x="641.8" y="116.2" width="16.5" height="227.8" rx="1.5" fill="#dd8452"><title>r16: 78 rows</title></rect>
+<rect x="659.8" y="107.5" width="16.5" height="236.5" rx="1.5" fill="#c44e52"><title>r32: 81 rows</title></rect>
+<text x="632.8" y="364" font-size="11" fill="#24292f" text-anchor="middle">0.8–1.0</text>
+<text x="64" y="390" font-size="11" fill="#57606a">F1 bucket</text>
+<rect x="184" y="51" width="12" height="12" rx="2" fill="#8b93a1"/>
+<text x="202" y="61" font-size="11" fill="#24292f">baseline</text>
+<rect x="184" y="69" width="12" height="12" rx="2" fill="#4c72b0"/>
+<text x="202" y="79" font-size="11" fill="#24292f">r4</text>
+<rect x="184" y="87" width="12" height="12" rx="2" fill="#55a868"/>
+<text x="202" y="97" font-size="11" fill="#24292f">r8</text>
+<rect x="184" y="105" width="12" height="12" rx="2" fill="#dd8452"/>
+<text x="202" y="115" font-size="11" fill="#24292f">r16</text>
+<rect x="184" y="123" width="12" height="12" rx="2" fill="#c44e52"/>
+<text x="202" y="133" font-size="11" fill="#24292f">r32</text>
+</svg>
